@@ -47,7 +47,7 @@ Transformació de Categòriques: Les variables com Sex, Embarked i Deck van ser 
 Model Seleccionat: (Aquí expliques el model que vas triar, per exemple: "Es va optar per un RandomForestClassifier per la seva robustesa...")
 
 4. Resultats i Conclusions
-El model final va aconseguir una precisió (accuracy) del XX% en el conjunt de dades de test.
+El model final va aconseguir una precisió (accuracy) del 80% en el conjunt de dades de test.
 
 Factors Clau de Supervivència: L'anàlisi i el model confirmen que el sexe, la classe social i l'edat van ser els factors més determinants per sobreviure al naufragi.
 
@@ -58,4 +58,5 @@ Clona aquest repositori: git clone [URL_DEL_TEU_REPOSITORI]
 
 Instal·la les dependències: pip install -r requirements.txt
 
-Executa el Jupyter Notebook: titanic_analysis.ipynb
+
+Executa el Jupyter Notebook: Titanic_Project_EDA.ipynb
